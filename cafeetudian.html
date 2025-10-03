@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Étudiant - Bienvenue</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle, rgba(255,255,255,0.2) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .emoji-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-amber-50 to-amber-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-amber-900 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="coffee" class="text-amber-300"></i>
+                <span class="font-bold text-xl">Café Étudiant</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-amber-300 transition">Accueil</a>
+                <a href="#menu" class="hover:text-amber-300 transition">Menu</a>
+                <a href="#ambiance" class="hover:text-amber-300 transition">Ambiance</a>
+                <a href="#contact" class="hover:text-amber-300 transition">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-amber-900 mb-4">
+                    Bienvenue au Café-Étudiant <span class="text-amber-600">☕</span>
+                </h1>
+                <p class="text-lg text-gray-700 mb-6">
+                    L'endroit où la pause devient un moment de plaisir ! Par des élèves, pour des élèves.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg font-medium transition shadow-lg">
+                        Voir le Menu
+                    </a>
+                    <a href="#ambiance" class="border-2 border-amber-600 text-amber-600 hover:bg-amber-50 px-6 py-3 rounded-lg font-medium transition">
+                        Découvrir
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="bg-white p-4 rounded-xl shadow-xl transform rotate-2">
+                    <img src="http://static.photos/food/640x360/42" alt="Café étudiant" class="rounded-lg w-full h-64 object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-amber-100 p-4 rounded-lg shadow-lg transform -rotate-2">
+                    <div class="flex items-center">
+                        <div class="bg-amber-200 rounded-full p-2 mr-3">
+                            <i data-feather="map-pin" class="text-amber-800"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium text-amber-900">Salle H115</p>
+                            <p class="text-sm text-amber-700">Bâtiment principal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute -top-6 -right-6 bg-white p-3 rounded-full shadow-lg emoji-float">
+                    <span class="text-3xl">🎲</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Cards -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-amber-50 p-6 rounded-xl border border-amber-100 hover:border-amber-300 transition">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="clock" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Quand venir ?</h3>
+                    <p class="text-gray-700">Pendant les pauses (midi, récréations) selon les horaires affichés</p>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl border border-amber-100 hover:border-amber-300 transition">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="users" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Par qui ?</h3>
+                    <p class="text-gray-700">Projet rémunéré géré par des étudiants motivés</p>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl border border-amber-100 hover:border-amber-300 transition">
+                    <div class="text-amber-600 mb-4">
+                        <i data-feather="smile" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Pourquoi ?</h3>
+                    <p class="text-gray-700">Manger, boire, jouer et socialiser entre cours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16 bg-amber-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-amber-900 mb-2">Menu du Jour</h2>
+                <p class="text-amber-700">Prix dingues pour étudiants !</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Plats -->
+                <div class="bg-white p-6 rounded-xl shadow-md menu-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 p-2 rounded-lg mr-4">
+                            <i data-feather="utensils" class="text-amber-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-amber-900">Plats</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Pâté poulet</span>
+                            <span class="font-bold text-amber-600">2,50$</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Pâté bœuf</span>
+                            <span class="font-bold text-amber-600">2,75$</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Grilled-cheese</span>
+                            <span class="font-bold text-amber-600">2,75$</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2">
+                            <span>Sandwich Halal</span>
+                            <span class="font-bold text-amber-600">4,50$</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Boissons -->
+                <div class="bg-white p-6 rounded-xl shadow-md menu-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 p-2 rounded-lg mr-4">
+                            <i data-feather="droplet" class="text-amber-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-amber-900">Boissons</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Eau</span>
+                            <span class="font-bold text-amber-600">1,00$</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Jus Tropical / Raisin</span>
+                            <span class="font-bold text-amber-600">1,25$</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Lait au chocolat</span>
+                            <span class="font-bold text-amber-600">1,50$</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2">
+                            <span>Gatorade (Bleu cool / Punch)</span>
+                            <span class="font-bold text-amber-600">3,00$</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Collations & Suppléments -->
+                <div class="bg-white p-6 rounded-xl shadow-md menu-card transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 p-2 rounded-lg mr-4">
+                            <i data-feather="box" class="text-amber-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-amber-900">Collations</h3>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex justify-between items-center pb-2">
+                            <span>Biscuits</span>
+                            <span class="font-bold text-amber-600">1,50$</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="bg-amber-100 p-2 rounded-lg mr-4">
+                            <i data-feather="plus" class="text-amber-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-amber-900">Suppléments</h3>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center border-b border-amber-50 pb-2">
+                            <span>Ketchup</span>
+                            <span class="font-bold text-amber-600">0,15$</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2">
+                            <span>Mayonnaise</span>
+                            <span class="font-bold text-amber-600">0,20$</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center text-sm text-amber-700">
+                <p>Les prix peuvent varier légèrement — vérifie sur place !</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambiance Section -->
+    <section id="ambiance" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-amber-900 mb-2">L'Ambiance et Services</h2>
+                <p class="text-amber-700">Tout ce qu'on a pensé pour ton confort</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-amber-50 p-6 rounded-xl text-center">
+                    <div class="text-4xl mb-4">🎲</div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Jeux de société</h3>
+                    <p class="text-gray-700">Uno, Échecs, Baby-foot et plus encore</p>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl text-center">
+                    <div class="text-4xl mb-4">🪑</div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Tables pour tous</h3>
+                    <p class="text-gray-700">Solo, duo ou groupe de 6</p>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl text-center">
+                    <div class="text-4xl mb-4">🔢</div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Numéros de commande</h3>
+                    <p class="text-gray-700">Pas de perte, pas de stress</p>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-xl text-center">
+                    <div class="text-4xl mb-4">🎧</div>
+                    <h3 class="text-xl font-bold text-amber-900 mb-2">Musique chill</h3>
+                    <p class="text-gray-700">Ambiance parfaite pour te détendre</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="http://static.photos/workspace/640x360/12" alt="Espace café" class="rounded-lg shadow-lg w-full h-64 object-cover">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-amber-900 mb-4">Un espace pensé pour toi</h3>
+                    <p class="text-gray-700 mb-4">
+                        "Pour des élèves, par des élèves" — c'est notre devise, et on la vit chaque jour ! 
+                        Le Café-Étudiant est bien plus qu'un simple endroit pour manger entre les cours.
+                    </p>
+                    <p class="text-gray-700">
+                        C'est un lieu de rencontre, de détente et de plaisir où tu peux décompresser, 
+                        retrouver tes amis ou même faire de nouvelles connaissances autour d'un jeu.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-amber-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">Tu veux nous contacter ?</h2>
+                <p>Une idée, suggestion ou envie de rejoindre l'équipe ?</p>
+            </div>
+            
+            <div class="max-w-2xl mx-auto bg-amber-700 rounded-xl p-8 shadow-lg">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Contacte Serey Suon</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i data-feather="mail" class="mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-medium">Par courriel</p>
+                                    <p>serey.suon@ymcaquebec.org</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i data-feather="send" class="mr-3 mt-1"></i>
+                                <div>
+                                    <p class="font-medium">Via Teams</p>
+                                    <p>Contactez-la directement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-4">Suis-nous</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-amber-600 hover:bg-amber-500 p-3 rounded-full transition">
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/stex_cafeetudiant?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="bg-amber-600 hover:bg-amber-500 p-3 rounded-full transition">
+                                <i data-feather="instagram"></i>
+                            </a>
+</div>
+                        <div class="mt-6">
+                            <p class="text-amber-200 text-sm">
+                                Retrouve nos horaires et actualités sur les réseaux sociaux !
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i data-feather="coffee" class="text-amber-300"></i>
+                        <span class="font-bold">Café Étudiant</span>
+                    </div>
+                    <p class="text-sm text-amber-200 mt-1">Salle H115, bâtiment principal</p>
+                </div>
+                <div class="text-sm text-amber-200">
+                    <p>© 2023 Café Étudiant. Tous droits réservés.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple animation for menu cards on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.menu-card').forEach(card => {
+            card.style.opacity = "0";
+            card.style.transform = "translateY(20px)";
+            card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
